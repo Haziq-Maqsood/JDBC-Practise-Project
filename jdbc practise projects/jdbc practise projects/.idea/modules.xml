@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/JavaProgramming/JavaProgramming.iml" filepath="$PROJECT_DIR$/JavaProgramming/JavaProgramming.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bankingSystem/bankingSystem.iml" filepath="$PROJECT_DIR$/bankingSystem/bankingSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/haziq JDBC/haziq JDBC.iml" filepath="$PROJECT_DIR$/haziq JDBC/haziq JDBC.iml" />
+      <module fileurl="file://$PROJECT_DIR$/jdbc p/jdbc p.iml" filepath="$PROJECT_DIR$/jdbc p/jdbc p.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/jdbc projects.iml" filepath="$PROJECT_DIR$/.idea/jdbc projects.iml" />
+    </modules>
+  </component>
+</project>
